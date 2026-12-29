@@ -8,6 +8,7 @@ node_modules
 
 # Next.js
 /.next/
+/.next-*/
 /out/
 
 # Production
@@ -29,3 +30,4 @@ yarn-error.log*
 next-env.d.ts
 
 Design.md
+.originkit/
